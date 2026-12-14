@@ -1,8 +1,8 @@
 {
-  "date_utc": "2026-12-07T23:47:44.034878+00:00",
-  "commit_sha": "bae7f8c94efb8b69130ddb6847dec78bc9810243",
+  "date_utc": "2026-12-14T23:29:51.818266+00:00",
+  "commit_sha": "d187c653697f180da837277161c6341c223eca63",
   "start_requested": "2018-01-01",
-  "end_exclusive": "2026-12-08",
+  "end_exclusive": "2026-12-15",
   "dataset": "REAL Yahoo Finance/yfinance daily OHLC (research use; not commercial redistributable license)",
   "selection_protocol": "60% train,20% validation,20% final holdout; 12 predefined configs per asset; holdout never consulted for selection",
   "limitations": [
@@ -304,16 +304,16 @@
     {
       "symbol": "EURUSD=X",
       "category": "Divisas",
-      "bars": 2264,
+      "bars": 2267,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "f43b434b79d6ddb0e43419fd8fdf5e17fb616dfdb52e0147aad94bfcf0300b1b",
+      "last": "2026-12-14",
+      "ohlc_sha256": "efd5c73fce4e0e79258c4464a0945e9994f85016dd448655b7b7e7e384aa92e0",
       "periods": {
-        "train_end": "2023-04-26",
-        "validation_start": "2023-04-27",
-        "validation_end": "2025-02-07",
-        "holdout_start": "2025-02-10",
-        "last": "2026-12-07"
+        "train_end": "2023-04-28",
+        "validation_start": "2023-05-01",
+        "validation_end": "2025-02-11",
+        "holdout_start": "2025-02-12",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -337,10 +337,10 @@
           "return_pct": -0.0274,
           "max_drawdown_pct": -1.7213,
           "trades": 10,
-          "sharpe": -0.00688,
+          "sharpe": -0.00687,
           "win_rate_pct": 20.0,
-          "benchmark_20pct_passive_pct": -1.7102,
-          "excess_vs_passive_pct": 1.6828
+          "benchmark_20pct_passive_pct": -1.6208,
+          "excess_vs_passive_pct": 1.5934
         },
         "validation": {
           "return_pct": 0.1081,
@@ -348,45 +348,45 @@
           "trades": 5,
           "sharpe": 0.09405,
           "win_rate_pct": 40.0,
-          "benchmark_20pct_passive_pct": -1.1977,
-          "excess_vs_passive_pct": 1.3058
+          "benchmark_20pct_passive_pct": -1.2885,
+          "excess_vs_passive_pct": 1.3966
         },
         "holdout": {
           "return_pct": 0.5827,
           "max_drawdown_pct": -0.5804,
           "trades": 4,
-          "sharpe": 0.52108,
+          "sharpe": 0.5205,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": 1.0891,
-          "excess_vs_passive_pct": -0.5064
+          "benchmark_20pct_passive_pct": 0.7326,
+          "excess_vs_passive_pct": -0.1499
         },
         "stress": {
           "2": {
             "return_pct": 0.3694,
             "max_drawdown_pct": -0.6802,
             "trades": 4,
-            "sharpe": 0.33555,
+            "sharpe": 0.33518,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": 1.0891,
-            "excess_vs_passive_pct": -0.7197
+            "benchmark_20pct_passive_pct": 0.7326,
+            "excess_vs_passive_pct": -0.3632
           },
           "3": {
             "return_pct": 0.159,
             "max_drawdown_pct": -0.7776,
             "trades": 4,
-            "sharpe": 0.14402,
+            "sharpe": 0.14386,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": 1.0891,
-            "excess_vs_passive_pct": -0.9301
+            "benchmark_20pct_passive_pct": 0.7326,
+            "excess_vs_passive_pct": -0.5736
           },
           "5": {
             "return_pct": -0.2521,
             "max_drawdown_pct": -1.049,
             "trades": 4,
-            "sharpe": -0.20792,
+            "sharpe": -0.20769,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": 1.0891,
-            "excess_vs_passive_pct": -1.3411
+            "benchmark_20pct_passive_pct": 0.7326,
+            "excess_vs_passive_pct": -0.9846
           }
         },
         "gates": {
@@ -399,23 +399,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 1.12299
+        "selection_score": 1.20037
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "6758.T",
       "category": "Acciones Asia Pacifico",
-      "bars": 2191,
+      "bars": 2197,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "52fdf624f75893fef4f268e5970b05846254a2c88b72131f87f801e854b6b55a",
+      "last": "2026-12-14",
+      "ohlc_sha256": "19bf60b9bb5ecde727faa1d23bfb49150599a46cef2e27fb38b322d158c67e3f",
       "periods": {
-        "train_end": "2023-05-02",
-        "validation_start": "2023-05-08",
-        "validation_end": "2025-02-17",
-        "holdout_start": "2025-02-18",
-        "last": "2026-12-07"
+        "train_end": "2023-05-10",
+        "validation_start": "2023-05-11",
+        "validation_end": "2025-02-21",
+        "holdout_start": "2025-02-25",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -436,59 +436,59 @@
           "breakout": 55
         },
         "train": {
-          "return_pct": 0.3941,
+          "return_pct": 0.2882,
           "max_drawdown_pct": -6.2325,
           "trades": 18,
-          "sharpe": 0.04295,
+          "sharpe": 0.03461,
           "win_rate_pct": 44.44444,
-          "benchmark_20pct_passive_pct": 31.2322,
-          "excess_vs_passive_pct": -30.8381
+          "benchmark_20pct_passive_pct": 30.9676,
+          "excess_vs_passive_pct": -30.6794
         },
         "validation": {
-          "return_pct": 6.3797,
+          "return_pct": 6.4669,
           "max_drawdown_pct": -1.5735,
           "trades": 8,
-          "sharpe": 1.38714,
+          "sharpe": 1.40175,
           "win_rate_pct": 62.5,
-          "benchmark_20pct_passive_pct": 11.5625,
-          "excess_vs_passive_pct": -5.1828
+          "benchmark_20pct_passive_pct": 10.6805,
+          "excess_vs_passive_pct": -4.2137
         },
         "holdout": {
           "return_pct": -5.3785,
           "max_drawdown_pct": -6.5205,
           "trades": 9,
-          "sharpe": -1.33928,
+          "sharpe": -1.33775,
           "win_rate_pct": 11.11111,
-          "benchmark_20pct_passive_pct": 2.727,
-          "excess_vs_passive_pct": -8.1055
+          "benchmark_20pct_passive_pct": 2.322,
+          "excess_vs_passive_pct": -7.7005
         },
         "stress": {
           "2": {
             "return_pct": -5.695,
             "max_drawdown_pct": -6.7826,
             "trades": 9,
-            "sharpe": -1.41302,
+            "sharpe": -1.4114,
             "win_rate_pct": 11.11111,
-            "benchmark_20pct_passive_pct": 2.727,
-            "excess_vs_passive_pct": -8.4221
+            "benchmark_20pct_passive_pct": 2.322,
+            "excess_vs_passive_pct": -8.0171
           },
           "3": {
             "return_pct": -6.0108,
             "max_drawdown_pct": -7.0441,
             "trades": 9,
-            "sharpe": -1.48498,
+            "sharpe": -1.48328,
             "win_rate_pct": 11.11111,
-            "benchmark_20pct_passive_pct": 2.727,
-            "excess_vs_passive_pct": -8.7378
+            "benchmark_20pct_passive_pct": 2.322,
+            "excess_vs_passive_pct": -8.3328
           },
           "5": {
             "return_pct": -6.6397,
             "max_drawdown_pct": -7.5656,
             "trades": 9,
-            "sharpe": -1.62318,
+            "sharpe": -1.62132,
             "win_rate_pct": 11.11111,
-            "benchmark_20pct_passive_pct": 2.727,
-            "excess_vs_passive_pct": -9.3668
+            "benchmark_20pct_passive_pct": 2.322,
+            "excess_vs_passive_pct": -8.9618
           }
         },
         "gates": {
@@ -501,23 +501,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -10.57984
+        "selection_score": -9.59659
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "CHF=X",
       "category": "Divisas",
-      "bars": 2266,
+      "bars": 2271,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "556aacff019153d41fa809e2aed819f34c1a8168096e50b0750ddda0b7cd11f5",
+      "last": "2026-12-14",
+      "ohlc_sha256": "6cd7cb401dc937cd12dd71cc29087c564e54abf6bf0800250ea96ad0f9b67234",
       "periods": {
-        "train_end": "2023-04-28",
-        "validation_start": "2023-05-01",
-        "validation_end": "2025-02-10",
-        "holdout_start": "2025-02-11",
-        "last": "2026-12-07"
+        "train_end": "2023-05-03",
+        "validation_start": "2023-05-04",
+        "validation_end": "2025-02-14",
+        "holdout_start": "2025-02-17",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -541,56 +541,56 @@
           "return_pct": -1.0212,
           "max_drawdown_pct": -1.6835,
           "trades": 14,
-          "sharpe": -0.30677,
+          "sharpe": -0.30643,
           "win_rate_pct": 21.42857,
-          "benchmark_20pct_passive_pct": -1.6401,
-          "excess_vs_passive_pct": 0.6189
+          "benchmark_20pct_passive_pct": -1.6736,
+          "excess_vs_passive_pct": 0.6524
         },
         "validation": {
           "return_pct": 1.4069,
           "max_drawdown_pct": -0.2855,
           "trades": 4,
-          "sharpe": 1.46817,
+          "sharpe": 1.46654,
           "win_rate_pct": 75.0,
-          "benchmark_20pct_passive_pct": 0.3563,
-          "excess_vs_passive_pct": 1.0506
+          "benchmark_20pct_passive_pct": 0.4489,
+          "excess_vs_passive_pct": 0.9579
         },
         "holdout": {
           "return_pct": -0.2521,
           "max_drawdown_pct": -0.7805,
           "trades": 3,
-          "sharpe": -0.2946,
+          "sharpe": -0.29428,
           "win_rate_pct": 33.33333,
-          "benchmark_20pct_passive_pct": -1.2898,
-          "excess_vs_passive_pct": 1.0376
+          "benchmark_20pct_passive_pct": -0.7335,
+          "excess_vs_passive_pct": 0.4813
         },
         "stress": {
           "2": {
             "return_pct": -0.4015,
             "max_drawdown_pct": -0.9085,
             "trades": 3,
-            "sharpe": -0.45799,
+            "sharpe": -0.45749,
             "win_rate_pct": 33.33333,
-            "benchmark_20pct_passive_pct": -1.2898,
-            "excess_vs_passive_pct": 0.8883
+            "benchmark_20pct_passive_pct": -0.7335,
+            "excess_vs_passive_pct": 0.332
           },
           "3": {
             "return_pct": -0.5507,
             "max_drawdown_pct": -1.0362,
             "trades": 3,
-            "sharpe": -0.54761,
+            "sharpe": -0.547,
             "win_rate_pct": 33.33333,
-            "benchmark_20pct_passive_pct": -1.2898,
-            "excess_vs_passive_pct": 0.7391
+            "benchmark_20pct_passive_pct": -0.7335,
+            "excess_vs_passive_pct": 0.1828
           },
           "5": {
             "return_pct": -0.8484,
             "max_drawdown_pct": -1.2914,
             "trades": 3,
-            "sharpe": -0.77565,
+            "sharpe": -0.7748,
             "win_rate_pct": 33.33333,
-            "benchmark_20pct_passive_pct": -1.2898,
-            "excess_vs_passive_pct": 0.4414
+            "benchmark_20pct_passive_pct": -0.7335,
+            "excess_vs_passive_pct": -0.1149
           }
         },
         "gates": {
@@ -603,23 +603,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 0.93638
+        "selection_score": 0.84871
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "6501.T",
       "category": "Acciones Asia Pacifico",
-      "bars": 2191,
+      "bars": 2197,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "cce961b32abb57f6e8182dbf2e4388121616802f8964239b8137ce8e7a63c939",
+      "last": "2026-12-14",
+      "ohlc_sha256": "55fc10f2c9411801b90d01598e418c88feba8df713b9f215964e1f3c32614242",
       "periods": {
-        "train_end": "2023-05-02",
-        "validation_start": "2023-05-08",
-        "validation_end": "2025-02-17",
-        "holdout_start": "2025-02-18",
-        "last": "2026-12-07"
+        "train_end": "2023-05-10",
+        "validation_start": "2023-05-11",
+        "validation_end": "2025-02-21",
+        "holdout_start": "2025-02-25",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
@@ -640,59 +640,59 @@
           "breakout": 40
         },
         "train": {
-          "return_pct": -4.7531,
+          "return_pct": -4.7542,
           "max_drawdown_pct": -8.2886,
           "trades": 26,
-          "sharpe": -0.33189,
+          "sharpe": -0.33142,
           "win_rate_pct": 26.92308,
-          "benchmark_20pct_passive_pct": 19.6464,
-          "excess_vs_passive_pct": -24.3995
+          "benchmark_20pct_passive_pct": 19.9949,
+          "excess_vs_passive_pct": -24.7491
         },
         "validation": {
-          "return_pct": 7.2386,
-          "max_drawdown_pct": -2.3512,
+          "return_pct": 6.3078,
+          "max_drawdown_pct": -2.7284,
           "trades": 11,
-          "sharpe": 1.02092,
-          "win_rate_pct": 54.54545,
-          "benchmark_20pct_passive_pct": 37.7584,
-          "excess_vs_passive_pct": -30.5198
+          "sharpe": 0.88814,
+          "win_rate_pct": 45.45455,
+          "benchmark_20pct_passive_pct": 34.7781,
+          "excess_vs_passive_pct": -28.4703
         },
         "holdout": {
           "return_pct": -6.6744,
-          "max_drawdown_pct": -7.5093,
+          "max_drawdown_pct": -7.5092,
           "trades": 9,
-          "sharpe": -1.21249,
+          "sharpe": -1.21111,
           "win_rate_pct": 22.22222,
-          "benchmark_20pct_passive_pct": 6.644,
-          "excess_vs_passive_pct": -13.3184
+          "benchmark_20pct_passive_pct": 8.891,
+          "excess_vs_passive_pct": -15.5654
         },
         "stress": {
           "2": {
             "return_pct": -7.0693,
             "max_drawdown_pct": -7.7689,
             "trades": 9,
-            "sharpe": -1.27916,
+            "sharpe": -1.2777,
             "win_rate_pct": 22.22222,
-            "benchmark_20pct_passive_pct": 6.644,
-            "excess_vs_passive_pct": -13.7133
+            "benchmark_20pct_passive_pct": 8.891,
+            "excess_vs_passive_pct": -15.9603
           },
           "3": {
             "return_pct": -7.4628,
             "max_drawdown_pct": -8.0804,
             "trades": 9,
-            "sharpe": -1.34432,
+            "sharpe": -1.34278,
             "win_rate_pct": 22.22222,
-            "benchmark_20pct_passive_pct": 6.644,
-            "excess_vs_passive_pct": -14.1067
+            "benchmark_20pct_passive_pct": 8.891,
+            "excess_vs_passive_pct": -16.3538
           },
           "5": {
             "return_pct": -7.8784,
             "max_drawdown_pct": -8.4131,
             "trades": 9,
-            "sharpe": -1.40998,
+            "sharpe": -1.40836,
             "win_rate_pct": 11.11111,
-            "benchmark_20pct_passive_pct": 6.644,
-            "excess_vs_passive_pct": -14.5224
+            "benchmark_20pct_passive_pct": 8.891,
+            "excess_vs_passive_pct": -16.7694
           }
         },
         "gates": {
@@ -705,23 +705,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -35.48467
+        "selection_score": -33.55429
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "NZDUSD=X",
       "category": "Divisas",
-      "bars": 2213,
+      "bars": 2217,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "794786518ed6d77f1817459764e39b3510faba8351c31e04048ad8aa90311a23",
+      "last": "2026-12-14",
+      "ohlc_sha256": "d7bd68d54ce738e6a7389f62fbe3f196c06caacfa876e94b65cf7ced4c26f822",
       "periods": {
-        "train_end": "2023-04-28",
-        "validation_start": "2023-05-01",
-        "validation_end": "2025-02-17",
-        "holdout_start": "2025-02-19",
-        "last": "2026-12-07"
+        "train_end": "2023-05-04",
+        "validation_start": "2023-05-05",
+        "validation_end": "2025-02-21",
+        "holdout_start": "2025-02-24",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 12,
@@ -745,10 +745,10 @@
           "return_pct": -0.3386,
           "max_drawdown_pct": -1.8418,
           "trades": 21,
-          "sharpe": -0.08238,
+          "sharpe": -0.08229,
           "win_rate_pct": 33.33333,
-          "benchmark_20pct_passive_pct": -2.72,
-          "excess_vs_passive_pct": 2.3814
+          "benchmark_20pct_passive_pct": -2.5443,
+          "excess_vs_passive_pct": 2.2057
         },
         "validation": {
           "return_pct": 0.2547,
@@ -756,45 +756,45 @@
           "trades": 9,
           "sharpe": 0.1684,
           "win_rate_pct": 33.33333,
-          "benchmark_20pct_passive_pct": -1.4229,
-          "excess_vs_passive_pct": 1.6776
+          "benchmark_20pct_passive_pct": -1.6722,
+          "excess_vs_passive_pct": 1.9269
         },
         "holdout": {
-          "return_pct": -1.7795,
-          "max_drawdown_pct": -1.7795,
-          "trades": 10,
-          "sharpe": -1.34882,
-          "win_rate_pct": 20.0,
-          "benchmark_20pct_passive_pct": -1.0724,
-          "excess_vs_passive_pct": -0.7071
+          "return_pct": -1.4284,
+          "max_drawdown_pct": -1.4284,
+          "trades": 9,
+          "sharpe": -1.12084,
+          "win_rate_pct": 22.22222,
+          "benchmark_20pct_passive_pct": -1.3996,
+          "excess_vs_passive_pct": -0.0289
         },
         "stress": {
           "2": {
-            "return_pct": -2.4491,
-            "max_drawdown_pct": -2.4491,
-            "trades": 10,
-            "sharpe": -1.72149,
-            "win_rate_pct": 10.0,
-            "benchmark_20pct_passive_pct": -1.0724,
-            "excess_vs_passive_pct": -1.3767
+            "return_pct": -2.0519,
+            "max_drawdown_pct": -2.0519,
+            "trades": 9,
+            "sharpe": -1.49219,
+            "win_rate_pct": 11.11111,
+            "benchmark_20pct_passive_pct": -1.3996,
+            "excess_vs_passive_pct": -0.6523
           },
           "3": {
-            "return_pct": -2.9819,
-            "max_drawdown_pct": -2.9819,
-            "trades": 10,
-            "sharpe": -2.01147,
-            "win_rate_pct": 10.0,
-            "benchmark_20pct_passive_pct": -1.0724,
-            "excess_vs_passive_pct": -1.9095
+            "return_pct": -2.5386,
+            "max_drawdown_pct": -2.5386,
+            "trades": 9,
+            "sharpe": -1.77597,
+            "win_rate_pct": 11.11111,
+            "benchmark_20pct_passive_pct": -1.3996,
+            "excess_vs_passive_pct": -1.139
           },
           "5": {
-            "return_pct": -4.0385,
-            "max_drawdown_pct": -4.0385,
-            "trades": 10,
-            "sharpe": -2.46258,
+            "return_pct": -3.5044,
+            "max_drawdown_pct": -3.5044,
+            "trades": 9,
+            "sharpe": -2.224,
             "win_rate_pct": 0.0,
-            "benchmark_20pct_passive_pct": -1.0724,
-            "excess_vs_passive_pct": -2.9661
+            "benchmark_20pct_passive_pct": -1.3996,
+            "excess_vs_passive_pct": -2.1049
           }
         },
         "gates": {
@@ -807,23 +807,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 1.7158
+        "selection_score": 1.93874
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "0700.HK",
       "category": "Acciones Asia Pacifico",
-      "bars": 2198,
+      "bars": 2203,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "8dd6bb2051245be6ea352e3a1db76016efd07c5e289335e9a1a66a8c1b0abc26",
+      "last": "2026-12-14",
+      "ohlc_sha256": "81162ea81e0932722abd45e408ec068d17ace64841b4a9780641bd9106c9236d",
       "periods": {
-        "train_end": "2023-05-10",
-        "validation_start": "2023-05-11",
-        "validation_end": "2025-02-25",
-        "holdout_start": "2025-02-26",
-        "last": "2026-12-07"
+        "train_end": "2023-05-15",
+        "validation_start": "2023-05-16",
+        "validation_end": "2025-03-03",
+        "holdout_start": "2025-03-04",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -845,21 +845,21 @@
         },
         "train": {
           "return_pct": 8.906,
-          "max_drawdown_pct": -2.6267,
+          "max_drawdown_pct": -2.6268,
           "trades": 6,
-          "sharpe": 0.94539,
+          "sharpe": 0.94431,
           "win_rate_pct": 66.66667,
-          "benchmark_20pct_passive_pct": -2.6048,
-          "excess_vs_passive_pct": 11.5108
+          "benchmark_20pct_passive_pct": -2.0032,
+          "excess_vs_passive_pct": 10.9092
         },
         "validation": {
           "return_pct": 4.8526,
           "max_drawdown_pct": -2.3534,
           "trades": 4,
-          "sharpe": 1.18503,
+          "sharpe": 1.18368,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": 10.1756,
-          "excess_vs_passive_pct": -5.323
+          "benchmark_20pct_passive_pct": 8.471,
+          "excess_vs_passive_pct": -3.6185
         },
         "holdout": {
           "return_pct": 0.0,
@@ -867,8 +867,8 @@
           "trades": 0,
           "sharpe": null,
           "win_rate_pct": null,
-          "benchmark_20pct_passive_pct": -6.1955,
-          "excess_vs_passive_pct": 6.1955
+          "benchmark_20pct_passive_pct": -5.4015,
+          "excess_vs_passive_pct": 5.4015
         },
         "stress": {
           "2": {
@@ -877,8 +877,8 @@
             "trades": 0,
             "sharpe": null,
             "win_rate_pct": null,
-            "benchmark_20pct_passive_pct": -6.1955,
-            "excess_vs_passive_pct": 6.1955
+            "benchmark_20pct_passive_pct": -5.4015,
+            "excess_vs_passive_pct": 5.4015
           },
           "3": {
             "return_pct": 0.0,
@@ -886,8 +886,8 @@
             "trades": 0,
             "sharpe": null,
             "win_rate_pct": null,
-            "benchmark_20pct_passive_pct": -6.1955,
-            "excess_vs_passive_pct": 6.1955
+            "benchmark_20pct_passive_pct": -5.4015,
+            "excess_vs_passive_pct": 5.4015
           },
           "5": {
             "return_pct": 0.0,
@@ -895,8 +895,8 @@
             "trades": 0,
             "sharpe": null,
             "win_rate_pct": null,
-            "benchmark_20pct_passive_pct": -6.1955,
-            "excess_vs_passive_pct": 6.1955
+            "benchmark_20pct_passive_pct": -5.4015,
+            "excess_vs_passive_pct": 5.4015
           }
         },
         "gates": {
@@ -909,23 +909,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -4.3024
+        "selection_score": -2.68814
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "GBPJPY=X",
       "category": "Divisas",
-      "bars": 2220,
+      "bars": 2223,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "630cb2455b088a840423425370a0070b6ac8c41084be9b851f96d78735c532ba",
+      "last": "2026-12-14",
+      "ohlc_sha256": "4896523ea0726385c18cc06e86bc081d60a56152ac8615783c2a33d0fb801a56",
       "periods": {
-        "train_end": "2023-05-11",
-        "validation_start": "2023-05-15",
-        "validation_end": "2025-02-18",
-        "holdout_start": "2025-02-19",
-        "last": "2026-12-07"
+        "train_end": "2023-05-15",
+        "validation_start": "2023-05-16",
+        "validation_end": "2025-02-20",
+        "holdout_start": "2025-02-21",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -949,56 +949,56 @@
           "return_pct": -1.99,
           "max_drawdown_pct": -3.0055,
           "trades": 25,
-          "sharpe": -0.36678,
+          "sharpe": -0.36664,
           "win_rate_pct": 32.0,
-          "benchmark_20pct_passive_pct": 2.2397,
-          "excess_vs_passive_pct": -4.2297
+          "benchmark_20pct_passive_pct": 2.2132,
+          "excess_vs_passive_pct": -4.2032
         },
         "validation": {
           "return_pct": 0.4844,
           "max_drawdown_pct": -1.2,
           "trades": 5,
-          "sharpe": 0.32449,
+          "sharpe": 0.32413,
           "win_rate_pct": 60.0,
-          "benchmark_20pct_passive_pct": 2.6052,
-          "excess_vs_passive_pct": -2.1208
+          "benchmark_20pct_passive_pct": 2.3343,
+          "excess_vs_passive_pct": -1.8499
         },
         "holdout": {
           "return_pct": 0.184,
           "max_drawdown_pct": -0.5832,
           "trades": 5,
-          "sharpe": 0.13397,
+          "sharpe": 0.13382,
           "win_rate_pct": 40.0,
-          "benchmark_20pct_passive_pct": 1.7261,
-          "excess_vs_passive_pct": -1.5421
+          "benchmark_20pct_passive_pct": 1.9665,
+          "excess_vs_passive_pct": -1.7825
         },
         "stress": {
           "2": {
             "return_pct": -0.0668,
             "max_drawdown_pct": -0.6424,
             "trades": 5,
-            "sharpe": -0.0422,
+            "sharpe": -0.04215,
             "win_rate_pct": 40.0,
-            "benchmark_20pct_passive_pct": 1.7261,
-            "excess_vs_passive_pct": -1.793
+            "benchmark_20pct_passive_pct": 1.9665,
+            "excess_vs_passive_pct": -2.0333
           },
           "3": {
             "return_pct": -0.3171,
             "max_drawdown_pct": -0.7617,
             "trades": 5,
-            "sharpe": -0.20633,
+            "sharpe": -0.2061,
             "win_rate_pct": 40.0,
-            "benchmark_20pct_passive_pct": 1.7261,
-            "excess_vs_passive_pct": -2.0432
+            "benchmark_20pct_passive_pct": 1.9665,
+            "excess_vs_passive_pct": -2.2836
           },
           "5": {
             "return_pct": -0.8183,
             "max_drawdown_pct": -1.0026,
             "trades": 5,
-            "sharpe": -0.48371,
+            "sharpe": -0.48317,
             "win_rate_pct": 40.0,
-            "benchmark_20pct_passive_pct": 1.7261,
-            "excess_vs_passive_pct": -2.5444
+            "benchmark_20pct_passive_pct": 1.9665,
+            "excess_vs_passive_pct": -2.7848
           }
         },
         "gates": {
@@ -1011,96 +1011,96 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -3.23897
+        "selection_score": -2.9641
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "0005.HK",
       "category": "Acciones Asia Pacifico",
-      "bars": 2188,
+      "bars": 2192,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "c04cacc70eb8c98a42cd245f0ac0ee3d13457180d279648227571a1254c0727f",
+      "last": "2026-12-14",
+      "ohlc_sha256": "e8a16c0e356b82c1b6ffd9949b682d022e0d762bbb3b65d3730229eb9f014610",
       "periods": {
-        "train_end": "2023-05-11",
-        "validation_start": "2023-05-12",
-        "validation_end": "2025-02-27",
-        "holdout_start": "2025-02-28",
-        "last": "2026-12-07"
+        "train_end": "2023-05-22",
+        "validation_start": "2023-05-23",
+        "validation_end": "2025-03-05",
+        "holdout_start": "2025-03-06",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
       "selected": {
-        "strategy": "Tendencia + pullback",
+        "strategy": "Ruptura Donchian",
         "params": {
           "initial_cash": 10000,
           "risk_pct": 1,
           "max_allocation_pct": 20,
           "fee_bps": 10,
           "slippage_bps": 5,
-          "stop_atr": 2.0,
+          "stop_atr": 2.5,
           "reward_risk": 2.0,
           "max_positions": 5,
-          "strategy": "Tendencia + pullback",
-          "fast": 20,
-          "slow": 100,
-          "breakout": 20
+          "strategy": "Ruptura Donchian",
+          "fast": 40,
+          "slow": 200,
+          "breakout": 55
         },
         "train": {
-          "return_pct": -1.4431,
-          "max_drawdown_pct": -3.3176,
-          "trades": 22,
-          "sharpe": -0.17273,
-          "win_rate_pct": 18.18182,
-          "benchmark_20pct_passive_pct": -1.5444,
-          "excess_vs_passive_pct": 0.1013
+          "return_pct": 0.6265,
+          "max_drawdown_pct": -2.9797,
+          "trades": 15,
+          "sharpe": 0.07154,
+          "win_rate_pct": 33.33333,
+          "benchmark_20pct_passive_pct": -1.2939,
+          "excess_vs_passive_pct": 1.9204
         },
         "validation": {
-          "return_pct": 4.9015,
-          "max_drawdown_pct": -2.0277,
-          "trades": 21,
-          "sharpe": 1.34323,
-          "win_rate_pct": 52.38095,
-          "benchmark_20pct_passive_pct": 14.474,
-          "excess_vs_passive_pct": -9.5725
+          "return_pct": 5.2272,
+          "max_drawdown_pct": -2.2519,
+          "trades": 11,
+          "sharpe": 1.43153,
+          "win_rate_pct": 63.63636,
+          "benchmark_20pct_passive_pct": 14.9326,
+          "excess_vs_passive_pct": -9.7054
         },
         "holdout": {
-          "return_pct": 6.1059,
-          "max_drawdown_pct": -3.7944,
-          "trades": 20,
-          "sharpe": 0.97014,
-          "win_rate_pct": 55.0,
-          "benchmark_20pct_passive_pct": 11.5933,
-          "excess_vs_passive_pct": -5.4874
+          "return_pct": 4.8791,
+          "max_drawdown_pct": -2.1304,
+          "trades": 13,
+          "sharpe": 1.01715,
+          "win_rate_pct": 46.15385,
+          "benchmark_20pct_passive_pct": 9.1206,
+          "excess_vs_passive_pct": -4.2416
         },
         "stress": {
           "2": {
-            "return_pct": 5.0437,
-            "max_drawdown_pct": -3.8191,
-            "trades": 20,
-            "sharpe": 0.80839,
-            "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": 11.5933,
-            "excess_vs_passive_pct": -6.5495
+            "return_pct": 4.158,
+            "max_drawdown_pct": -2.205,
+            "trades": 13,
+            "sharpe": 0.87119,
+            "win_rate_pct": 46.15385,
+            "benchmark_20pct_passive_pct": 9.1206,
+            "excess_vs_passive_pct": -4.9626
           },
           "3": {
-            "return_pct": 3.8149,
-            "max_drawdown_pct": -3.8438,
-            "trades": 20,
-            "sharpe": 0.61849,
-            "win_rate_pct": 45.0,
-            "benchmark_20pct_passive_pct": 11.5933,
-            "excess_vs_passive_pct": -7.7784
+            "return_pct": 3.4419,
+            "max_drawdown_pct": -2.3072,
+            "trades": 13,
+            "sharpe": 0.72449,
+            "win_rate_pct": 46.15385,
+            "benchmark_20pct_passive_pct": 9.1206,
+            "excess_vs_passive_pct": -5.6787
           },
           "5": {
-            "return_pct": 1.4011,
-            "max_drawdown_pct": -3.8931,
-            "trades": 20,
-            "sharpe": 0.23974,
-            "win_rate_pct": 45.0,
-            "benchmark_20pct_passive_pct": 11.5933,
-            "excess_vs_passive_pct": -10.1922
+            "return_pct": 2.1082,
+            "max_drawdown_pct": -2.5644,
+            "trades": 13,
+            "sharpe": 0.44591,
+            "win_rate_pct": 46.15385,
+            "benchmark_20pct_passive_pct": 9.1206,
+            "excess_vs_passive_pct": -7.0124
           }
         },
         "gates": {
@@ -1113,23 +1113,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -10.48284
+        "selection_score": -10.32295
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "EURAUD=X",
       "category": "Divisas",
-      "bars": 2242,
+      "bars": 2247,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "838d7f0998d6c9d641ca86b2de0bbdf90308e343d0eba6ce4691c0784bda363c",
+      "last": "2026-12-14",
+      "ohlc_sha256": "a49904d47f4897af29fd8bec3f62c55a04d1cb17c1d28014e86568f9463e2e2c",
       "periods": {
-        "train_end": "2023-05-08",
-        "validation_start": "2023-05-09",
-        "validation_end": "2025-02-12",
-        "holdout_start": "2025-02-13",
-        "last": "2026-12-07"
+        "train_end": "2023-05-11",
+        "validation_start": "2023-05-12",
+        "validation_end": "2025-02-18",
+        "holdout_start": "2025-02-19",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -1153,56 +1153,56 @@
           "return_pct": -0.1565,
           "max_drawdown_pct": -2.0721,
           "trades": 19,
-          "sharpe": -0.03955,
+          "sharpe": -0.0395,
           "win_rate_pct": 36.84211,
-          "benchmark_20pct_passive_pct": 1.2192,
-          "excess_vs_passive_pct": -1.3757
+          "benchmark_20pct_passive_pct": 1.0489,
+          "excess_vs_passive_pct": -1.2054
         },
         "validation": {
-          "return_pct": -0.1162,
+          "return_pct": -0.0678,
           "max_drawdown_pct": -1.0194,
           "trades": 8,
-          "sharpe": -0.06545,
+          "sharpe": -0.03593,
           "win_rate_pct": 25.0,
-          "benchmark_20pct_passive_pct": 0.2964,
-          "excess_vs_passive_pct": -0.4126
+          "benchmark_20pct_passive_pct": 0.2559,
+          "excess_vs_passive_pct": -0.3237
         },
         "holdout": {
-          "return_pct": -0.1907,
+          "return_pct": -0.0397,
           "max_drawdown_pct": -0.9505,
           "trades": 5,
-          "sharpe": -0.24231,
+          "sharpe": -0.04863,
           "win_rate_pct": 40.0,
-          "benchmark_20pct_passive_pct": -0.0229,
-          "excess_vs_passive_pct": -0.1678
+          "benchmark_20pct_passive_pct": 0.2458,
+          "excess_vs_passive_pct": -0.2854
         },
         "stress": {
           "2": {
-            "return_pct": -0.4698,
+            "return_pct": -0.3194,
             "max_drawdown_pct": -1.1177,
             "trades": 5,
-            "sharpe": -0.59097,
+            "sharpe": -0.39578,
             "win_rate_pct": 40.0,
-            "benchmark_20pct_passive_pct": -0.0229,
-            "excess_vs_passive_pct": -0.447
+            "benchmark_20pct_passive_pct": 0.2458,
+            "excess_vs_passive_pct": -0.5652
           },
           "3": {
-            "return_pct": -0.7481,
+            "return_pct": -0.5983,
             "max_drawdown_pct": -1.2846,
             "trades": 5,
-            "sharpe": -0.92851,
+            "sharpe": -0.72396,
             "win_rate_pct": 40.0,
-            "benchmark_20pct_passive_pct": -0.0229,
-            "excess_vs_passive_pct": -0.7252
+            "benchmark_20pct_passive_pct": 0.2458,
+            "excess_vs_passive_pct": -0.8441
           },
           "5": {
-            "return_pct": -1.3194,
+            "return_pct": -1.1709,
             "max_drawdown_pct": -1.7386,
             "trades": 5,
-            "sharpe": -1.42134,
-            "win_rate_pct": 20.0,
-            "benchmark_20pct_passive_pct": -0.0229,
-            "excess_vs_passive_pct": -1.2965
+            "sharpe": -1.21567,
+            "win_rate_pct": 40.0,
+            "benchmark_20pct_passive_pct": 0.2458,
+            "excess_vs_passive_pct": -1.4167
           }
         },
         "gates": {
@@ -1215,23 +1215,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -0.92679
+        "selection_score": -0.81476
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "005930.KS",
       "category": "Acciones Asia Pacifico",
-      "bars": 2183,
+      "bars": 2191,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "8ba21a81b002eb55202c2ab5329a040b16e39740d029fcc5a9e6539f5eaa8c16",
+      "last": "2026-12-14",
+      "ohlc_sha256": "f48ff456a2e6fa030ff5088583ad0849fbd53142379cabae4f67327c971c7968",
       "periods": {
-        "train_end": "2023-05-02",
-        "validation_start": "2023-05-03",
-        "validation_end": "2025-02-20",
-        "holdout_start": "2025-02-21",
-        "last": "2026-12-07"
+        "train_end": "2023-05-04",
+        "validation_start": "2023-05-08",
+        "validation_end": "2025-02-25",
+        "holdout_start": "2025-02-26",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
@@ -1252,59 +1252,59 @@
           "breakout": 20
         },
         "train": {
-          "return_pct": 8.2236,
-          "max_drawdown_pct": -3.7786,
+          "return_pct": 8.1696,
+          "max_drawdown_pct": -3.7806,
           "trades": 25,
-          "sharpe": 0.63636,
+          "sharpe": 0.63204,
           "win_rate_pct": 56.0,
-          "benchmark_20pct_passive_pct": 10.0405,
-          "excess_vs_passive_pct": -1.8169
+          "benchmark_20pct_passive_pct": 9.7662,
+          "excess_vs_passive_pct": -1.5966
         },
         "validation": {
-          "return_pct": 1.6999,
+          "return_pct": 1.2865,
           "max_drawdown_pct": -1.7532,
           "trades": 10,
-          "sharpe": 0.47331,
+          "sharpe": 0.35912,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": -1.4806,
-          "excess_vs_passive_pct": 3.1805
+          "benchmark_20pct_passive_pct": -1.9988,
+          "excess_vs_passive_pct": 3.2853
         },
         "holdout": {
-          "return_pct": 24.9559,
+          "return_pct": 24.958,
           "max_drawdown_pct": -2.7755,
           "trades": 21,
-          "sharpe": 2.93373,
+          "sharpe": 2.94184,
           "win_rate_pct": 71.42857,
-          "benchmark_20pct_passive_pct": 46.4599,
-          "excess_vs_passive_pct": -21.504
+          "benchmark_20pct_passive_pct": 44.6546,
+          "excess_vs_passive_pct": -19.6966
         },
         "stress": {
           "2": {
-            "return_pct": 23.701,
+            "return_pct": 23.7051,
             "max_drawdown_pct": -2.9377,
             "trades": 21,
-            "sharpe": 2.80993,
+            "sharpe": 2.8183,
             "win_rate_pct": 71.42857,
-            "benchmark_20pct_passive_pct": 46.4599,
-            "excess_vs_passive_pct": -22.759
+            "benchmark_20pct_passive_pct": 44.6546,
+            "excess_vs_passive_pct": -20.9495
           },
           "3": {
-            "return_pct": 18.9675,
-            "max_drawdown_pct": -3.0995,
+            "return_pct": 18.9735,
+            "max_drawdown_pct": -3.0996,
             "trades": 20,
-            "sharpe": 2.16309,
+            "sharpe": 2.1687,
             "win_rate_pct": 70.0,
-            "benchmark_20pct_passive_pct": 46.4599,
-            "excess_vs_passive_pct": -27.4924
+            "benchmark_20pct_passive_pct": 44.6546,
+            "excess_vs_passive_pct": -25.6811
           },
           "5": {
-            "return_pct": 17.6185,
+            "return_pct": 17.6284,
             "max_drawdown_pct": -3.4223,
             "trades": 20,
-            "sharpe": 2.03613,
+            "sharpe": 2.04238,
             "win_rate_pct": 70.0,
-            "benchmark_20pct_passive_pct": 46.4599,
-            "excess_vs_passive_pct": -28.8414
+            "benchmark_20pct_passive_pct": 44.6546,
+            "excess_vs_passive_pct": -27.0262
           }
         },
         "gates": {
@@ -1317,23 +1317,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 2.382
+        "selection_score": 2.51985
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "AUDJPY=X",
       "category": "Divisas",
-      "bars": 2186,
+      "bars": 2189,
       "first": "2018-01-01",
-      "last": "2026-12-07",
-      "ohlc_sha256": "f12549a348d52836d3db218aac7c77601bf3fa7c1d52ea747e6484b2fd51ee13",
+      "last": "2026-12-14",
+      "ohlc_sha256": "56c061c6367632c4badcdfdbd72fd873d66484ace96559f4750b38b5933f4bba",
       "periods": {
-        "train_end": "2023-05-17",
-        "validation_start": "2023-05-18",
-        "validation_end": "2025-02-20",
-        "holdout_start": "2025-02-21",
-        "last": "2026-12-07"
+        "train_end": "2023-05-19",
+        "validation_start": "2023-05-22",
+        "validation_end": "2025-02-25",
+        "holdout_start": "2025-02-26",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 9,
@@ -1354,22 +1354,22 @@
           "breakout": 20
         },
         "train": {
-          "return_pct": -0.2367,
+          "return_pct": -0.003,
           "max_drawdown_pct": -2.5486,
           "trades": 18,
-          "sharpe": -0.05449,
+          "sharpe": 0.00317,
           "win_rate_pct": 33.33333,
-          "benchmark_20pct_passive_pct": 0.6686,
-          "excess_vs_passive_pct": -0.9053
+          "benchmark_20pct_passive_pct": 0.9078,
+          "excess_vs_passive_pct": -0.9108
         },
         "validation": {
           "return_pct": 0.6365,
           "max_drawdown_pct": -0.6596,
           "trades": 3,
-          "sharpe": 0.42535,
+          "sharpe": 0.42487,
           "win_rate_pct": 66.66667,
-          "benchmark_20pct_passive_pct": 0.943,
-          "excess_vs_passive_pct": -0.3065
+          "benchmark_20pct_passive_pct": 0.7206,
+          "excess_vs_passive_pct": -0.0842
         },
         "holdout": {
           "return_pct": -1.4323,
@@ -1377,8 +1377,8 @@
           "trades": 4,
           "sharpe": -1.35793,
           "win_rate_pct": 0.0,
-          "benchmark_20pct_passive_pct": 2.054,
-          "excess_vs_passive_pct": -3.4863
+          "benchmark_20pct_passive_pct": 2.0532,
+          "excess_vs_passive_pct": -3.4855
         },
         "stress": {
           "2": {
@@ -1387,8 +1387,8 @@
             "trades": 4,
             "sharpe": -1.47735,
             "win_rate_pct": 0.0,
-            "benchmark_20pct_passive_pct": 2.054,
-            "excess_vs_passive_pct": -3.6814
+            "benchmark_20pct_passive_pct": 2.0532,
+            "excess_vs_passive_pct": -3.6807
           },
           "3": {
             "return_pct": -1.8222,
@@ -1396,8 +1396,8 @@
             "trades": 4,
             "sharpe": -1.57923,
             "win_rate_pct": 0.0,
-            "benchmark_20pct_passive_pct": 2.054,
-            "excess_vs_passive_pct": -3.8762
+            "benchmark_20pct_passive_pct": 2.0532,
+            "excess_vs_passive_pct": -3.8754
           },
           "5": {
             "return_pct": -2.2106,
@@ -1405,8 +1405,8 @@
             "trades": 4,
             "sharpe": -1.73825,
             "win_rate_pct": 0.0,
-            "benchmark_20pct_passive_pct": 2.054,
-            "excess_vs_passive_pct": -4.2646
+            "benchmark_20pct_passive_pct": 2.0532,
+            "excess_vs_passive_pct": -4.2639
           }
         },
         "gates": {
@@ -1419,23 +1419,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -0.68383
+        "selection_score": -0.45067
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "2330.TW",
       "category": "Acciones Asia Pacifico",
-      "bars": 2168,
+      "bars": 2172,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "e1ea11d51bd741345a05b22ba8b00435b896a9c149646b32d9a0c3b96ae2b93b",
+      "last": "2026-12-14",
+      "ohlc_sha256": "db29fb3cf5156cf155b90d8f9645e56bdafa244d80888bae3540f9a255357dc5",
       "periods": {
-        "train_end": "2023-05-12",
-        "validation_start": "2023-05-15",
-        "validation_end": "2025-02-26",
-        "holdout_start": "2025-02-27",
-        "last": "2026-12-07"
+        "train_end": "2023-05-18",
+        "validation_start": "2023-05-19",
+        "validation_end": "2025-03-05",
+        "holdout_start": "2025-03-06",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
@@ -1459,10 +1459,10 @@
           "return_pct": 5.6416,
           "max_drawdown_pct": -5.8644,
           "trades": 22,
-          "sharpe": 0.46954,
+          "sharpe": 0.4693,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": 29.866,
-          "excess_vs_passive_pct": -24.2245
+          "benchmark_20pct_passive_pct": 33.2843,
+          "excess_vs_passive_pct": -27.6427
         },
         "validation": {
           "return_pct": 4.8418,
@@ -1470,45 +1470,45 @@
           "trades": 11,
           "sharpe": 0.76747,
           "win_rate_pct": 45.45455,
-          "benchmark_20pct_passive_pct": 24.1872,
-          "excess_vs_passive_pct": -19.3454
+          "benchmark_20pct_passive_pct": 19.6025,
+          "excess_vs_passive_pct": -14.7607
         },
         "holdout": {
-          "return_pct": 9.3512,
+          "return_pct": 10.0199,
           "max_drawdown_pct": -2.8471,
           "trades": 12,
-          "sharpe": 1.32719,
+          "sharpe": 1.40989,
           "win_rate_pct": 66.66667,
-          "benchmark_20pct_passive_pct": 22.1984,
-          "excess_vs_passive_pct": -12.8473
+          "benchmark_20pct_passive_pct": 21.9701,
+          "excess_vs_passive_pct": -11.9501
         },
         "stress": {
           "2": {
-            "return_pct": 8.6502,
+            "return_pct": 9.3137,
             "max_drawdown_pct": -2.8992,
             "trades": 12,
-            "sharpe": 1.23494,
+            "sharpe": 1.31847,
             "win_rate_pct": 66.66667,
-            "benchmark_20pct_passive_pct": 22.1984,
-            "excess_vs_passive_pct": -13.5482
+            "benchmark_20pct_passive_pct": 21.9701,
+            "excess_vs_passive_pct": -12.6563
           },
           "3": {
-            "return_pct": 7.9536,
+            "return_pct": 8.612,
             "max_drawdown_pct": -2.9513,
             "trades": 12,
-            "sharpe": 1.14171,
+            "sharpe": 1.22598,
             "win_rate_pct": 66.66667,
-            "benchmark_20pct_passive_pct": 22.1984,
-            "excess_vs_passive_pct": -14.2448
+            "benchmark_20pct_passive_pct": 21.9701,
+            "excess_vs_passive_pct": -13.3581
           },
           "5": {
-            "return_pct": 6.5893,
+            "return_pct": 7.2375,
             "max_drawdown_pct": -3.0554,
             "trades": 12,
-            "sharpe": 0.95772,
+            "sharpe": 1.04333,
             "win_rate_pct": 66.66667,
-            "benchmark_20pct_passive_pct": 22.1984,
-            "excess_vs_passive_pct": -15.6091
+            "benchmark_20pct_passive_pct": 21.9701,
+            "excess_vs_passive_pct": -14.7326
           }
         },
         "gates": {
@@ -1521,23 +1521,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -23.9458
+        "selection_score": -19.87383
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "EWH",
       "category": "ETF globales e indices",
-      "bars": 2244,
+      "bars": 2249,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "8376336c55da528464c11189cf7ae4c1f9cd6b3f60c54f945b7b55e3a51dd8fc",
+      "last": "2026-12-14",
+      "ohlc_sha256": "c17c25a0823f7b7734ef6fe5da92b1ee5a2146cce574a7ded9ad7592ccac8e53",
       "periods": {
-        "train_end": "2023-05-09",
-        "validation_start": "2023-05-10",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-11",
+        "validation_start": "2023-05-12",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -1558,59 +1558,59 @@
           "breakout": 55
         },
         "train": {
-          "return_pct": 3.3556,
-          "max_drawdown_pct": -2.4127,
+          "return_pct": 2.97,
+          "max_drawdown_pct": -2.7767,
           "trades": 13,
-          "sharpe": 0.42748,
+          "sharpe": 0.37669,
           "win_rate_pct": 38.46154,
-          "benchmark_20pct_passive_pct": -1.9141,
-          "excess_vs_passive_pct": 5.2697
+          "benchmark_20pct_passive_pct": -1.9676,
+          "excess_vs_passive_pct": 4.9376
         },
         "validation": {
           "return_pct": 1.533,
           "max_drawdown_pct": -2.3639,
           "trades": 4,
-          "sharpe": 0.40749,
+          "sharpe": 0.40704,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": -1.5712,
-          "excess_vs_passive_pct": 3.1042
+          "benchmark_20pct_passive_pct": -0.7871,
+          "excess_vs_passive_pct": 2.3202
         },
         "holdout": {
           "return_pct": -0.5009,
           "max_drawdown_pct": -2.3716,
           "trades": 10,
-          "sharpe": -0.15517,
+          "sharpe": -0.15499,
           "win_rate_pct": 30.0,
-          "benchmark_20pct_passive_pct": 7.8177,
-          "excess_vs_passive_pct": -8.3187
+          "benchmark_20pct_passive_pct": 6.816,
+          "excess_vs_passive_pct": -7.3169
         },
         "stress": {
           "2": {
             "return_pct": -1.0758,
             "max_drawdown_pct": -2.7329,
             "trades": 10,
-            "sharpe": -0.3407,
+            "sharpe": -0.34032,
             "win_rate_pct": 30.0,
-            "benchmark_20pct_passive_pct": 7.8177,
-            "excess_vs_passive_pct": -8.8935
+            "benchmark_20pct_passive_pct": 6.816,
+            "excess_vs_passive_pct": -7.8918
           },
           "3": {
             "return_pct": -1.6377,
             "max_drawdown_pct": -3.1183,
             "trades": 10,
-            "sharpe": -0.51876,
+            "sharpe": -0.51818,
             "win_rate_pct": 30.0,
-            "benchmark_20pct_passive_pct": 7.8177,
-            "excess_vs_passive_pct": -9.4554
+            "benchmark_20pct_passive_pct": 6.816,
+            "excess_vs_passive_pct": -8.4537
           },
           "5": {
             "return_pct": -1.6718,
             "max_drawdown_pct": -3.5039,
             "trades": 9,
-            "sharpe": -0.49828,
+            "sharpe": -0.49773,
             "win_rate_pct": 33.33333,
-            "benchmark_20pct_passive_pct": 7.8177,
-            "excess_vs_passive_pct": -9.4895
+            "benchmark_20pct_passive_pct": 6.816,
+            "excess_vs_passive_pct": -8.4878
           }
         },
         "gates": {
@@ -1623,23 +1623,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 3.18549
+        "selection_score": 2.35167
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "ALGO-USD",
       "category": "Cripto",
-      "bars": 2727,
+      "bars": 2734,
       "first": "2019-06-21",
-      "last": "2026-12-07",
-      "ohlc_sha256": "437613c049211b0d3406c3c44e389d990f600ba281c7a00e1686f99488281488",
+      "last": "2026-12-14",
+      "ohlc_sha256": "5764d0b8ed9b3b1a82ec0c8b1dc6126fd886700d725be41b5145ff076250aeb0",
       "periods": {
-        "train_end": "2023-12-12",
-        "validation_start": "2023-12-13",
-        "validation_end": "2025-06-09",
-        "holdout_start": "2025-06-10",
-        "last": "2026-12-07"
+        "train_end": "2023-12-16",
+        "validation_start": "2023-12-17",
+        "validation_end": "2025-06-15",
+        "holdout_start": "2025-06-16",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
@@ -1660,59 +1660,59 @@
           "breakout": 40
         },
         "train": {
-          "return_pct": 5.7697,
+          "return_pct": 5.7687,
           "max_drawdown_pct": -4.1973,
           "trades": 20,
-          "sharpe": 0.36799,
+          "sharpe": 0.36388,
           "win_rate_pct": 35.0,
-          "benchmark_20pct_passive_pct": -18.7628,
-          "excess_vs_passive_pct": 24.5325
+          "benchmark_20pct_passive_pct": -18.7629,
+          "excess_vs_passive_pct": 24.5316
         },
         "validation": {
           "return_pct": 8.2123,
           "max_drawdown_pct": -2.9271,
           "trades": 8,
-          "sharpe": 1.14122,
+          "sharpe": 1.13912,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": -0.1142,
-          "excess_vs_passive_pct": 8.3265
+          "benchmark_20pct_passive_pct": -1.4848,
+          "excess_vs_passive_pct": 9.6971
         },
         "holdout": {
           "return_pct": 0.7254,
           "max_drawdown_pct": -5.2257,
           "trades": 7,
-          "sharpe": 0.15623,
+          "sharpe": 0.15609,
           "win_rate_pct": 28.57143,
-          "benchmark_20pct_passive_pct": -9.2837,
-          "excess_vs_passive_pct": 10.0091
+          "benchmark_20pct_passive_pct": -9.747,
+          "excess_vs_passive_pct": 10.4724
         },
         "stress": {
           "2": {
             "return_pct": 0.5603,
             "max_drawdown_pct": -5.3165,
             "trades": 7,
-            "sharpe": 0.12475,
+            "sharpe": 0.12463,
             "win_rate_pct": 28.57143,
-            "benchmark_20pct_passive_pct": -9.2837,
-            "excess_vs_passive_pct": 9.844
+            "benchmark_20pct_passive_pct": -9.747,
+            "excess_vs_passive_pct": 10.3073
           },
           "3": {
             "return_pct": 0.3954,
             "max_drawdown_pct": -5.4074,
             "trades": 7,
-            "sharpe": 0.0932,
+            "sharpe": 0.09312,
             "win_rate_pct": 28.57143,
-            "benchmark_20pct_passive_pct": -9.2837,
-            "excess_vs_passive_pct": 9.6791
+            "benchmark_20pct_passive_pct": -9.747,
+            "excess_vs_passive_pct": 10.1424
           },
           "5": {
             "return_pct": 0.066,
             "max_drawdown_pct": -5.589,
             "trades": 7,
-            "sharpe": 0.02997,
+            "sharpe": 0.02994,
             "win_rate_pct": 28.57143,
-            "benchmark_20pct_passive_pct": -9.2837,
-            "excess_vs_passive_pct": 9.3497
+            "benchmark_20pct_passive_pct": -9.747,
+            "excess_vs_passive_pct": 9.813
           }
         },
         "gates": {
@@ -1725,23 +1725,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 11.00611
+        "selection_score": 12.37653
       },
       "status": "RESEARCH_SHORTLIST"
     },
     {
       "symbol": "CSL.AX",
       "category": "Acciones Asia Pacifico",
-      "bars": 2263,
+      "bars": 2268,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "4d9b2333be27630ae088a0338daa79f37c60977ccfa462c194e9cca7c9092781",
+      "last": "2026-12-14",
+      "ohlc_sha256": "bd12b879215ed3bf6f4dc7e9a3bbd3e5d179f3b3bdc733df1b8be7b442b8d455",
       "periods": {
-        "train_end": "2023-05-15",
-        "validation_start": "2023-05-16",
-        "validation_end": "2025-02-25",
-        "holdout_start": "2025-02-26",
-        "last": "2026-12-07"
+        "train_end": "2023-05-18",
+        "validation_start": "2023-05-19",
+        "validation_end": "2025-03-03",
+        "holdout_start": "2025-03-04",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -1762,59 +1762,59 @@
           "breakout": 40
         },
         "train": {
-          "return_pct": -2.4142,
+          "return_pct": -2.7334,
           "max_drawdown_pct": -5.6207,
           "trades": 23,
-          "sharpe": -0.2241,
-          "win_rate_pct": 30.43478,
-          "benchmark_20pct_passive_pct": 26.5791,
-          "excess_vs_passive_pct": -28.9933
+          "sharpe": -0.25466,
+          "win_rate_pct": 26.08696,
+          "benchmark_20pct_passive_pct": 25.824,
+          "excess_vs_passive_pct": -28.5574
         },
         "validation": {
           "return_pct": 2.9195,
           "max_drawdown_pct": -1.5458,
           "trades": 5,
-          "sharpe": 1.04105,
+          "sharpe": 1.0399,
           "win_rate_pct": 60.0,
-          "benchmark_20pct_passive_pct": -2.3784,
-          "excess_vs_passive_pct": 5.2979
+          "benchmark_20pct_passive_pct": -2.4244,
+          "excess_vs_passive_pct": 5.3439
         },
         "holdout": {
           "return_pct": 4.7362,
           "max_drawdown_pct": -2.5115,
           "trades": 4,
-          "sharpe": 0.71948,
+          "sharpe": 0.71868,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": -4.092,
-          "excess_vs_passive_pct": 8.8282
+          "benchmark_20pct_passive_pct": -4.6459,
+          "excess_vs_passive_pct": 9.3821
         },
         "stress": {
           "2": {
             "return_pct": 4.5032,
             "max_drawdown_pct": -2.5678,
             "trades": 4,
-            "sharpe": 0.68684,
+            "sharpe": 0.68608,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": -4.092,
-            "excess_vs_passive_pct": 8.5952
+            "benchmark_20pct_passive_pct": -4.6459,
+            "excess_vs_passive_pct": 9.1491
           },
           "3": {
             "return_pct": 4.2706,
             "max_drawdown_pct": -2.6241,
             "trades": 4,
-            "sharpe": 0.65393,
+            "sharpe": 0.65321,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": -4.092,
-            "excess_vs_passive_pct": 8.3626
+            "benchmark_20pct_passive_pct": -4.6459,
+            "excess_vs_passive_pct": 8.9165
           },
           "5": {
             "return_pct": 3.8068,
             "max_drawdown_pct": -2.7365,
             "trades": 4,
-            "sharpe": 0.5874,
+            "sharpe": 0.58675,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": -4.092,
-            "excess_vs_passive_pct": 7.8988
+            "benchmark_20pct_passive_pct": -4.6459,
+            "excess_vs_passive_pct": 8.4527
           }
         },
         "gates": {
@@ -1827,23 +1827,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 0.21848
+        "selection_score": 0.3139
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "ABBV",
       "category": "Acciones EEUU",
-      "bars": 2244,
+      "bars": 2250,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "a5422eb850642fc46e8745e85f341e12a9b098e5bb0e2916b9828e955b304ee4",
+      "last": "2026-12-14",
+      "ohlc_sha256": "325ae365c89558a59935cf64e6835ede48eebc0218c44bf7c66be00884d3c7c4",
       "periods": {
-        "train_end": "2023-05-09",
-        "validation_start": "2023-05-10",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-12",
+        "validation_start": "2023-05-15",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 11,
@@ -1864,59 +1864,59 @@
           "breakout": 20
         },
         "train": {
-          "return_pct": 8.828,
-          "max_drawdown_pct": -3.1004,
-          "trades": 31,
-          "sharpe": 0.69551,
-          "win_rate_pct": 54.83871,
-          "benchmark_20pct_passive_pct": 18.3465,
-          "excess_vs_passive_pct": -9.5185
+          "return_pct": 7.6985,
+          "max_drawdown_pct": -3.6663,
+          "trades": 32,
+          "sharpe": 0.60619,
+          "win_rate_pct": 53.125,
+          "benchmark_20pct_passive_pct": 18.4301,
+          "excess_vs_passive_pct": -10.7316
         },
         "validation": {
-          "return_pct": 5.3128,
+          "return_pct": 5.8306,
           "max_drawdown_pct": -3.5871,
           "trades": 14,
-          "sharpe": 1.05818,
+          "sharpe": 1.14827,
           "win_rate_pct": 64.28571,
-          "benchmark_20pct_passive_pct": 9.786,
-          "excess_vs_passive_pct": -4.4732
+          "benchmark_20pct_passive_pct": 10.4731,
+          "excess_vs_passive_pct": -4.6425
         },
         "holdout": {
-          "return_pct": -1.6669,
+          "return_pct": -2.5699,
           "max_drawdown_pct": -4.4736,
-          "trades": 15,
-          "sharpe": -0.35919,
-          "win_rate_pct": 26.66667,
-          "benchmark_20pct_passive_pct": 9.9373,
-          "excess_vs_passive_pct": -11.6042
+          "trades": 16,
+          "sharpe": -0.57473,
+          "win_rate_pct": 25.0,
+          "benchmark_20pct_passive_pct": 8.6196,
+          "excess_vs_passive_pct": -11.1895
         },
         "stress": {
           "2": {
-            "return_pct": -2.4607,
+            "return_pct": -3.4034,
             "max_drawdown_pct": -4.8899,
-            "trades": 15,
-            "sharpe": -0.53586,
-            "win_rate_pct": 26.66667,
-            "benchmark_20pct_passive_pct": 9.9373,
-            "excess_vs_passive_pct": -12.398
+            "trades": 16,
+            "sharpe": -0.76291,
+            "win_rate_pct": 25.0,
+            "benchmark_20pct_passive_pct": 8.6196,
+            "excess_vs_passive_pct": -12.023
           },
           "3": {
-            "return_pct": -3.2533,
+            "return_pct": -4.235,
             "max_drawdown_pct": -5.3467,
-            "trades": 15,
-            "sharpe": -0.71069,
-            "win_rate_pct": 26.66667,
-            "benchmark_20pct_passive_pct": 9.9373,
-            "excess_vs_passive_pct": -13.1906
+            "trades": 16,
+            "sharpe": -0.94772,
+            "win_rate_pct": 25.0,
+            "benchmark_20pct_passive_pct": 8.6196,
+            "excess_vs_passive_pct": -12.8546
           },
           "5": {
-            "return_pct": -4.8284,
-            "max_drawdown_pct": -6.304,
-            "trades": 15,
-            "sharpe": -1.04985,
-            "win_rate_pct": 26.66667,
-            "benchmark_20pct_passive_pct": 9.9373,
-            "excess_vs_passive_pct": -14.7656
+            "return_pct": -5.8858,
+            "max_drawdown_pct": -6.6179,
+            "trades": 16,
+            "sharpe": -1.29952,
+            "win_rate_pct": 25.0,
+            "benchmark_20pct_passive_pct": 8.6196,
+            "excess_vs_passive_pct": -14.5054
           }
         },
         "gates": {
@@ -1929,23 +1929,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -6.9771
+        "selection_score": -7.32837
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "MRK",
       "category": "Acciones EEUU",
-      "bars": 2245,
+      "bars": 2250,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "0175fd198b42756d199f841c3aa217ea46bcf21728f8c8eda5fca3c4dfe23426",
+      "last": "2026-12-14",
+      "ohlc_sha256": "00562b500f7521934de255e1f3225fd4c84ddd3b93145a6b16c603ebeabb5468",
       "periods": {
-        "train_end": "2023-05-09",
-        "validation_start": "2023-05-10",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-12",
+        "validation_start": "2023-05-15",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
@@ -1966,59 +1966,59 @@
           "breakout": 40
         },
         "train": {
-          "return_pct": -2.1096,
+          "return_pct": -2.1594,
           "max_drawdown_pct": -8.0875,
           "trades": 24,
-          "sharpe": -0.18277,
+          "sharpe": -0.18713,
           "win_rate_pct": 33.33333,
-          "benchmark_20pct_passive_pct": 31.5087,
-          "excess_vs_passive_pct": -33.6182
+          "benchmark_20pct_passive_pct": 31.3814,
+          "excess_vs_passive_pct": -33.5408
         },
         "validation": {
           "return_pct": 2.258,
           "max_drawdown_pct": -1.4369,
           "trades": 4,
-          "sharpe": 1.05304,
+          "sharpe": 1.05186,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": -3.7626,
-          "excess_vs_passive_pct": 6.0206
+          "benchmark_20pct_passive_pct": -3.3725,
+          "excess_vs_passive_pct": 5.6305
         },
         "holdout": {
           "return_pct": 2.1491,
           "max_drawdown_pct": -2.3559,
           "trades": 9,
-          "sharpe": 0.39186,
+          "sharpe": 0.39143,
           "win_rate_pct": 44.44444,
-          "benchmark_20pct_passive_pct": 13.1382,
-          "excess_vs_passive_pct": -10.9891
+          "benchmark_20pct_passive_pct": 11.6032,
+          "excess_vs_passive_pct": -9.4541
         },
         "stress": {
           "2": {
             "return_pct": 1.6616,
             "max_drawdown_pct": -2.414,
             "trades": 9,
-            "sharpe": 0.30804,
+            "sharpe": 0.3077,
             "win_rate_pct": 44.44444,
-            "benchmark_20pct_passive_pct": 13.1382,
-            "excess_vs_passive_pct": -11.4767
+            "benchmark_20pct_passive_pct": 11.6032,
+            "excess_vs_passive_pct": -9.9416
           },
           "3": {
             "return_pct": 1.1762,
             "max_drawdown_pct": -2.4721,
             "trades": 9,
-            "sharpe": 0.22358,
+            "sharpe": 0.22333,
             "win_rate_pct": 44.44444,
-            "benchmark_20pct_passive_pct": 13.1382,
-            "excess_vs_passive_pct": -11.962
+            "benchmark_20pct_passive_pct": 11.6032,
+            "excess_vs_passive_pct": -10.427
           },
           "5": {
             "return_pct": 0.2124,
             "max_drawdown_pct": -2.5882,
             "trades": 9,
-            "sharpe": 0.05348,
+            "sharpe": 0.05342,
             "win_rate_pct": 44.44444,
-            "benchmark_20pct_passive_pct": 13.1382,
-            "excess_vs_passive_pct": -12.9259
+            "benchmark_20pct_passive_pct": 11.6032,
+            "excess_vs_passive_pct": -11.3908
           }
         },
         "gates": {
@@ -2031,23 +2031,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 0.32842
+        "selection_score": -0.05256
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "HG=F",
       "category": "Bonos materias primas REIT",
-      "bars": 2246,
+      "bars": 2251,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "8ac0d51df62f87f45c6f11d61fa657175d1fb6dd8e24261b1d9e7d89e14c29a4",
+      "last": "2026-12-14",
+      "ohlc_sha256": "2986675f7aeb6b63992e43607c50701fa0e0f85a66efff948b6b7ae48d899002",
       "periods": {
-        "train_end": "2023-05-11",
-        "validation_start": "2023-05-12",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-16",
+        "validation_start": "2023-05-17",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 12,
@@ -2071,56 +2071,56 @@
           "return_pct": 0.4773,
           "max_drawdown_pct": -5.8288,
           "trades": 19,
-          "sharpe": 0.05594,
+          "sharpe": 0.05587,
           "win_rate_pct": 42.10526,
-          "benchmark_20pct_passive_pct": 2.7119,
-          "excess_vs_passive_pct": -2.2346
+          "benchmark_20pct_passive_pct": 2.4478,
+          "excess_vs_passive_pct": -1.9705
         },
         "validation": {
-          "return_pct": 2.9907,
+          "return_pct": 2.9793,
           "max_drawdown_pct": -2.1979,
           "trades": 9,
-          "sharpe": 0.75095,
+          "sharpe": 0.73931,
           "win_rate_pct": 55.55556,
-          "benchmark_20pct_passive_pct": 4.3078,
-          "excess_vs_passive_pct": -1.3171
+          "benchmark_20pct_passive_pct": 4.1224,
+          "excess_vs_passive_pct": -1.1431
         },
         "holdout": {
           "return_pct": 0.4873,
           "max_drawdown_pct": -2.952,
           "trades": 12,
-          "sharpe": 0.09037,
+          "sharpe": 0.09027,
           "win_rate_pct": 33.33333,
-          "benchmark_20pct_passive_pct": 4.8306,
-          "excess_vs_passive_pct": -4.3433
+          "benchmark_20pct_passive_pct": 3.1553,
+          "excess_vs_passive_pct": -2.668
         },
         "stress": {
           "2": {
             "return_pct": -0.1645,
             "max_drawdown_pct": -3.2381,
             "trades": 12,
-            "sharpe": -0.00501,
+            "sharpe": -0.005,
             "win_rate_pct": 33.33333,
-            "benchmark_20pct_passive_pct": 4.8306,
-            "excess_vs_passive_pct": -4.995
+            "benchmark_20pct_passive_pct": 3.1553,
+            "excess_vs_passive_pct": -3.3197
           },
           "3": {
             "return_pct": -0.8119,
             "max_drawdown_pct": -3.5233,
             "trades": 12,
-            "sharpe": -0.09991,
+            "sharpe": -0.0998,
             "win_rate_pct": 33.33333,
-            "benchmark_20pct_passive_pct": 4.8306,
-            "excess_vs_passive_pct": -5.6425
+            "benchmark_20pct_passive_pct": 3.1553,
+            "excess_vs_passive_pct": -3.9672
           },
           "5": {
             "return_pct": -2.0941,
             "max_drawdown_pct": -4.3951,
             "trades": 12,
-            "sharpe": -0.28746,
+            "sharpe": -0.28714,
             "win_rate_pct": 33.33333,
-            "benchmark_20pct_passive_pct": 4.8306,
-            "excess_vs_passive_pct": -6.9247
+            "benchmark_20pct_passive_pct": 3.1553,
+            "excess_vs_passive_pct": -5.2494
           }
         },
         "gates": {
@@ -2133,23 +2133,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -2.43733
+        "selection_score": -2.22314
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "DIS",
       "category": "Acciones EEUU",
-      "bars": 2245,
+      "bars": 2250,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "4b25ad67ef53780fd038a1f535a84f26cff45b40e044eeaa2fba6f1229542dae",
+      "last": "2026-12-14",
+      "ohlc_sha256": "154c3a7c64bd2b9f3b292a473248f86057d2e6eca9207ef8a2e2818163200c81",
       "periods": {
-        "train_end": "2023-05-09",
-        "validation_start": "2023-05-10",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-12",
+        "validation_start": "2023-05-15",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 8,
@@ -2170,59 +2170,59 @@
           "breakout": 20
         },
         "train": {
-          "return_pct": 4.443,
-          "max_drawdown_pct": -3.8616,
+          "return_pct": 2.945,
+          "max_drawdown_pct": -5.2405,
           "trades": 24,
-          "sharpe": 0.35652,
+          "sharpe": 0.23593,
           "win_rate_pct": 37.5,
-          "benchmark_20pct_passive_pct": -1.2041,
-          "excess_vs_passive_pct": 5.6472
+          "benchmark_20pct_passive_pct": -3.0786,
+          "excess_vs_passive_pct": 6.0236
         },
         "validation": {
           "return_pct": 5.5529,
           "max_drawdown_pct": -1.7228,
           "trades": 7,
-          "sharpe": 1.20283,
+          "sharpe": 1.20148,
           "win_rate_pct": 71.42857,
-          "benchmark_20pct_passive_pct": 2.261,
-          "excess_vs_passive_pct": 3.2919
+          "benchmark_20pct_passive_pct": 4.8128,
+          "excess_vs_passive_pct": 0.7401
         },
         "holdout": {
-          "return_pct": 1.4391,
+          "return_pct": 1.3251,
           "max_drawdown_pct": -4.0158,
           "trades": 10,
-          "sharpe": 0.32491,
+          "sharpe": 0.29936,
           "win_rate_pct": 50.0,
-          "benchmark_20pct_passive_pct": 4.5074,
-          "excess_vs_passive_pct": -3.0683
+          "benchmark_20pct_passive_pct": 3.8845,
+          "excess_vs_passive_pct": -2.5594
         },
         "stress": {
           "2": {
-            "return_pct": 0.8855,
+            "return_pct": 0.7722,
             "max_drawdown_pct": -4.3379,
             "trades": 10,
-            "sharpe": 0.20538,
+            "sharpe": 0.18013,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": 4.5074,
-            "excess_vs_passive_pct": -3.6219
+            "benchmark_20pct_passive_pct": 3.8845,
+            "excess_vs_passive_pct": -3.1122
           },
           "3": {
-            "return_pct": 0.3349,
+            "return_pct": 0.2224,
             "max_drawdown_pct": -4.6589,
             "trades": 10,
-            "sharpe": 0.08581,
+            "sharpe": 0.06111,
             "win_rate_pct": 50.0,
-            "benchmark_20pct_passive_pct": 4.5074,
-            "excess_vs_passive_pct": -4.1724
+            "benchmark_20pct_passive_pct": 3.8845,
+            "excess_vs_passive_pct": -3.6621
           },
           "5": {
-            "return_pct": -0.757,
+            "return_pct": -0.8682,
             "max_drawdown_pct": -5.3413,
             "trades": 10,
-            "sharpe": -0.15171,
+            "sharpe": -0.17457,
             "win_rate_pct": 40.0,
-            "benchmark_20pct_passive_pct": 4.5074,
-            "excess_vs_passive_pct": -5.2644
+            "benchmark_20pct_passive_pct": 3.8845,
+            "excess_vs_passive_pct": -4.7526
           }
         },
         "gates": {
@@ -2235,23 +2235,23 @@
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 3.56664
+        "selection_score": 0.9964
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "BAC",
       "category": "Acciones EEUU",
-      "bars": 2245,
+      "bars": 2250,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "bf25e8ef361c19dd8e7e661109b80115ea01442cffbb1afda58a82899bb55eb5",
+      "last": "2026-12-14",
+      "ohlc_sha256": "38f1f96956862b2375fe8a6d0b8dbf523ebbed046069d676f162d8faf07a0e2c",
       "periods": {
-        "train_end": "2023-05-09",
-        "validation_start": "2023-05-10",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-12",
+        "validation_start": "2023-05-15",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
@@ -2275,56 +2275,56 @@
           "return_pct": 5.1251,
           "max_drawdown_pct": -1.9971,
           "trades": 23,
-          "sharpe": 0.5471,
+          "sharpe": 0.54649,
           "win_rate_pct": 30.43478,
-          "benchmark_20pct_passive_pct": 0.7717,
-          "excess_vs_passive_pct": 4.3535
+          "benchmark_20pct_passive_pct": 0.3436,
+          "excess_vs_passive_pct": 4.7815
         },
         "validation": {
           "return_pct": 4.6209,
           "max_drawdown_pct": -1.4899,
           "trades": 16,
-          "sharpe": 0.95481,
+          "sharpe": 0.95375,
           "win_rate_pct": 43.75,
-          "benchmark_20pct_passive_pct": 14.1933,
-          "excess_vs_passive_pct": -9.5723
+          "benchmark_20pct_passive_pct": 15.0314,
+          "excess_vs_passive_pct": -10.4105
         },
         "holdout": {
-          "return_pct": 0.9794,
+          "return_pct": 1.6905,
           "max_drawdown_pct": -1.6489,
-          "trades": 11,
-          "sharpe": 0.27254,
-          "win_rate_pct": 27.27273,
-          "benchmark_20pct_passive_pct": 2.171,
-          "excess_vs_passive_pct": -1.1916
+          "trades": 10,
+          "sharpe": 0.46806,
+          "win_rate_pct": 30.0,
+          "benchmark_20pct_passive_pct": 0.3351,
+          "excess_vs_passive_pct": 1.3554
         },
         "stress": {
           "2": {
-            "return_pct": 0.3433,
+            "return_pct": 1.1095,
             "max_drawdown_pct": -1.7277,
-            "trades": 11,
-            "sharpe": 0.10164,
-            "win_rate_pct": 27.27273,
-            "benchmark_20pct_passive_pct": 2.171,
-            "excess_vs_passive_pct": -1.8278
+            "trades": 10,
+            "sharpe": 0.30886,
+            "win_rate_pct": 30.0,
+            "benchmark_20pct_passive_pct": 0.3351,
+            "excess_vs_passive_pct": 0.7744
           },
           "3": {
-            "return_pct": -0.2887,
-            "max_drawdown_pct": -1.8293,
-            "trades": 11,
-            "sharpe": -0.06508,
-            "win_rate_pct": 27.27273,
-            "benchmark_20pct_passive_pct": 2.171,
-            "excess_vs_passive_pct": -2.4597
+            "return_pct": 0.5321,
+            "max_drawdown_pct": -1.8064,
+            "trades": 10,
+            "sharpe": 0.1524,
+            "win_rate_pct": 30.0,
+            "benchmark_20pct_passive_pct": 0.3351,
+            "excess_vs_passive_pct": 0.1969
           },
           "5": {
-            "return_pct": -1.5403,
+            "return_pct": -0.6126,
             "max_drawdown_pct": -2.2601,
-            "trades": 11,
-            "sharpe": -0.3827,
-            "win_rate_pct": 27.27273,
-            "benchmark_20pct_passive_pct": 2.171,
-            "excess_vs_passive_pct": -3.7113
+            "trades": 10,
+            "sharpe": -0.14896,
+            "win_rate_pct": 30.0,
+            "benchmark_20pct_passive_pct": 0.3351,
+            "excess_vs_passive_pct": -0.9477
           }
         },
         "gates": {
@@ -2332,28 +2332,28 @@
           "validation_beats_passive": false,
           "validation_drawdown_below_15pct": true,
           "holdout_positive": true,
-          "holdout_beats_passive": false,
+          "holdout_beats_passive": true,
           "holdout_trades_at_least_5": true,
           "holdout_2x_cost_positive": true,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -9.36625
+        "selection_score": -10.14025
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "V",
       "category": "Acciones EEUU",
-      "bars": 2245,
+      "bars": 2250,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "79a40d1ed7cdb3ea4572b6a871eecaed0144ae988cfc1620e31eedf3e3a06e3b",
+      "last": "2026-12-14",
+      "ohlc_sha256": "f89896083d79a076435872eb287ac87f27ee96ec66a9b4291541deb7381d41d7",
       "periods": {
-        "train_end": "2023-05-09",
-        "validation_start": "2023-05-10",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-12",
+        "validation_start": "2023-05-15",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 10,
@@ -2374,59 +2374,59 @@
           "breakout": 20
         },
         "train": {
-          "return_pct": 0.1486,
+          "return_pct": 0.0253,
           "max_drawdown_pct": -3.8622,
           "trades": 44,
-          "sharpe": 0.02376,
-          "win_rate_pct": 34.09091,
-          "benchmark_20pct_passive_pct": 22.1829,
-          "excess_vs_passive_pct": -22.0342
+          "sharpe": 0.0127,
+          "win_rate_pct": 31.81818,
+          "benchmark_20pct_passive_pct": 21.9245,
+          "excess_vs_passive_pct": -21.8992
         },
         "validation": {
           "return_pct": 5.321,
           "max_drawdown_pct": -1.4857,
           "trades": 18,
-          "sharpe": 1.62351,
+          "sharpe": 1.62169,
           "win_rate_pct": 38.88889,
-          "benchmark_20pct_passive_pct": 10.7204,
-          "excess_vs_passive_pct": -5.3994
+          "benchmark_20pct_passive_pct": 11.5765,
+          "excess_vs_passive_pct": -6.2555
         },
         "holdout": {
-          "return_pct": -1.5587,
+          "return_pct": -1.7699,
           "max_drawdown_pct": -4.5111,
           "trades": 15,
-          "sharpe": -0.47507,
+          "sharpe": -0.5308,
           "win_rate_pct": 20.0,
-          "benchmark_20pct_passive_pct": 4.9558,
-          "excess_vs_passive_pct": -6.5146
+          "benchmark_20pct_passive_pct": 4.012,
+          "excess_vs_passive_pct": -5.7818
         },
         "stress": {
           "2": {
-            "return_pct": -2.387,
+            "return_pct": -2.5962,
             "max_drawdown_pct": -5.0822,
             "trades": 15,
-            "sharpe": -0.72571,
+            "sharpe": -0.77571,
             "win_rate_pct": 20.0,
-            "benchmark_20pct_passive_pct": 4.9558,
-            "excess_vs_passive_pct": -7.3429
+            "benchmark_20pct_passive_pct": 4.012,
+            "excess_vs_passive_pct": -6.6082
           },
           "3": {
-            "return_pct": -3.2083,
+            "return_pct": -3.4155,
             "max_drawdown_pct": -5.6498,
             "trades": 15,
-            "sharpe": -0.96631,
+            "sharpe": -1.01065,
             "win_rate_pct": 20.0,
-            "benchmark_20pct_passive_pct": 4.9558,
-            "excess_vs_passive_pct": -8.1641
+            "benchmark_20pct_passive_pct": 4.012,
+            "excess_vs_passive_pct": -7.4274
           },
           "5": {
-            "return_pct": -4.8298,
+            "return_pct": -5.0331,
             "max_drawdown_pct": -6.9403,
             "trades": 15,
-            "sharpe": -1.41049,
+            "sharpe": -1.44424,
             "win_rate_pct": 20.0,
-            "benchmark_20pct_passive_pct": 4.9558,
-            "excess_vs_passive_pct": -9.7856
+            "benchmark_20pct_passive_pct": 4.012,
+            "excess_vs_passive_pct": -9.0451
           }
         },
         "gates": {
@@ -2439,23 +2439,23 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": -9.40886
+        "selection_score": -10.25087
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     },
     {
       "symbol": "NKE",
       "category": "Acciones EEUU",
-      "bars": 2245,
+      "bars": 2250,
       "first": "2018-01-02",
-      "last": "2026-12-07",
-      "ohlc_sha256": "0051fd6f6fe88acf38f5e8cc03da1c7edabbb07397038b49b38f4bfad5faf7ca",
+      "last": "2026-12-14",
+      "ohlc_sha256": "958ce0a2080bc32c4c3d356704f093ca43e7e9dfd0c79720f52874a971b43864",
       "periods": {
-        "train_end": "2023-05-09",
-        "validation_start": "2023-05-10",
-        "validation_end": "2025-02-24",
-        "holdout_start": "2025-02-25",
-        "last": "2026-12-07"
+        "train_end": "2023-05-12",
+        "validation_start": "2023-05-15",
+        "validation_end": "2025-02-28",
+        "holdout_start": "2025-03-03",
+        "last": "2026-12-14"
       },
       "candidates_tested": 12,
       "eligible_candidates": 6,
@@ -2479,56 +2479,56 @@
           "return_pct": 8.8463,
           "max_drawdown_pct": -2.1975,
           "trades": 10,
-          "sharpe": 1.07053,
+          "sharpe": 1.06934,
           "win_rate_pct": 60.0,
-          "benchmark_20pct_passive_pct": 21.5228,
-          "excess_vs_passive_pct": -12.6764
+          "benchmark_20pct_passive_pct": 19.8997,
+          "excess_vs_passive_pct": -11.0534
         },
         "validation": {
-          "return_pct": -0.1188,
-          "max_drawdown_pct": -2.1429,
-          "trades": 3,
-          "sharpe": -0.03678,
-          "win_rate_pct": 33.33333,
-          "benchmark_20pct_passive_pct": -6.6444,
-          "excess_vs_passive_pct": 6.5256
+          "return_pct": -0.7631,
+          "max_drawdown_pct": -2.7741,
+          "trades": 4,
+          "sharpe": -0.27275,
+          "win_rate_pct": 25.0,
+          "benchmark_20pct_passive_pct": -6.38,
+          "excess_vs_passive_pct": 5.6169
         },
         "holdout": {
-          "return_pct": -2.5034,
+          "return_pct": -1.4748,
           "max_drawdown_pct": -2.924,
-          "trades": 3,
-          "sharpe": -0.88668,
+          "trades": 2,
+          "sharpe": -0.52992,
           "win_rate_pct": 0.0,
-          "benchmark_20pct_passive_pct": -11.1091,
-          "excess_vs_passive_pct": 8.6057
+          "benchmark_20pct_passive_pct": -10.6914,
+          "excess_vs_passive_pct": 9.2167
         },
         "stress": {
           "2": {
-            "return_pct": -2.6361,
+            "return_pct": -1.5652,
             "max_drawdown_pct": -2.9915,
-            "trades": 3,
-            "sharpe": -0.92879,
+            "trades": 2,
+            "sharpe": -0.56082,
             "win_rate_pct": 0.0,
-            "benchmark_20pct_passive_pct": -11.1091,
-            "excess_vs_passive_pct": 8.4729
+            "benchmark_20pct_passive_pct": -10.6914,
+            "excess_vs_passive_pct": 9.1262
           },
           "3": {
-            "return_pct": -2.7688,
+            "return_pct": -1.6556,
             "max_drawdown_pct": -3.0589,
-            "trades": 3,
-            "sharpe": -0.96978,
+            "trades": 2,
+            "sharpe": -0.5912,
             "win_rate_pct": 0.0,
-            "benchmark_20pct_passive_pct": -11.1091,
-            "excess_vs_passive_pct": 8.3402
+            "benchmark_20pct_passive_pct": -10.6914,
+            "excess_vs_passive_pct": 9.0358
           },
           "5": {
-            "return_pct": -3.0341,
+            "return_pct": -1.8363,
             "max_drawdown_pct": -3.1939,
-            "trades": 3,
-            "sharpe": -1.04113,
+            "trades": 2,
+            "sharpe": -0.64554,
             "win_rate_pct": 0.0,
-            "benchmark_20pct_passive_pct": -11.1091,
-            "excess_vs_passive_pct": 8.075
+            "benchmark_20pct_passive_pct": -10.6914,
+            "excess_vs_passive_pct": 8.8551
           }
         },
         "gates": {
@@ -2541,7 +2541,7 @@
           "holdout_2x_cost_positive": false,
           "holdout_drawdown_below_15pct": true
         },
-        "selection_score": 3.98127
+        "selection_score": 3.12666
       },
       "status": "FAILED_ROBUSTNESS_GATES"
     }
